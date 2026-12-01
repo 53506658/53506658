@@ -1,5 +1,1 @@
 google.com, pub-1727125738804934, DIRECT, f08c47fec0942fa0
-
-# Yandex Ads is also used by Cosmic Breaker.
-# Yandex App ID: 20516557
-# Yandex seller declaration: pending the official app-ads.txt entry from the Yandex dashboard.
