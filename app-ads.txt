@@ -1,1 +1,3 @@
 google.com, pub-1727125738804934, DIRECT, f08c47fec0942fa0
+
+# Yandex App ID: 20516557
