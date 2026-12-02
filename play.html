@@ -4,6 +4,33 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1727125738804934" crossorigin="anonymous"></script>
 <script>window.yaContextCb = window.yaContextCb || [];</script>
 <script src="https://yandex.ru/ads/system/context.js" async></script>
+<style>
+.game-container {
+  width: 100%;
+  height: min(75vh, 850px);
+  min-height: 520px;
+  overflow: hidden;
+  border: 1px solid #263653;
+  border-radius: 12px;
+  background: #070b18;
+}
+.game-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.game-help {
+  text-align: center;
+  margin-top: 14px;
+}
+@media (max-width: 600px) {
+  .game-container {
+    height: 72vh;
+    min-height: 440px;
+  }
+}
+</style>
 </head>
 <body><header><div class="wrap nav"><a class="brand" href="./">COSMIC BREAKER</a><nav class="links" aria-label="Main navigation"><a href="./about.html">About</a><a href="./play.html">Play</a><a href="./privacy-policy.html">Privacy</a><a href="./contact.html">Contact</a></nav></div></header>
 
@@ -20,7 +47,14 @@
   });
 </script>
 <main class="wrap"><section class="content"><div class="eyebrow">Play Cosmic Breaker</div><h1>Ready for the challenge?</h1>
-<div class="notice"><strong>The web game package has not been published here yet.</strong><br>The website pages are being prepared first. The clean Flutter Web release (without AdMob or Yandex ad code) must be added to this site before the game can run in the browser.</div>
-<h2>What will be available here</h2><ul><li>The browser version of Cosmic Breaker.</li><li>A responsive play area for supported desktop and mobile browsers.</li><li>No advertising scripts in this initial game build.</li></ul>
-<p>Until the web build is added, you can read the <a href="./about.html">game overview</a> or return to the <a href="./">home page</a>.</p>
+<div class="game-container">
+  <iframe
+    src="./game/"
+    title="Cosmic Breaker Browser Game"
+    allow="fullscreen; autoplay"
+    allowfullscreen
+    loading="eager">
+  </iframe>
+</div>
+<p class="game-help">Play Cosmic Breaker directly in your browser. For the best experience, use fullscreen mode.</p>
 </section></main><footer><div class="wrap foot"><span>© 2026 Cosmic Breaker</span><span><a href="./privacy-policy.html">Privacy</a> · <a href="./contact.html">Contact</a></span></div></footer></body></html>
