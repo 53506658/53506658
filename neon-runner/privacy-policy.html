@@ -44,7 +44,7 @@ main{padding:36px 0 64px}.eyebrow{color:var(--cyan);text-transform:uppercase;let
 </ul>
 
 <h2>3. Consent and privacy choices</h2>
-<p>The Android app uses Google's User Messaging Platform (UMP) to refresh consent information and display a consent form when required. Advertising requests are made only when the consent SDK indicates that requests are permitted. The app also passes the applicable consent state to the Yandex Mobile Ads SDK before initializing it.</p>
+<p>The Android app uses Google's User Messaging Platform (UMP) to refresh consent information and display a consent form when required. Advertising requests are made only when UMP indicates that requests are permitted. UMP stores consent choices using the IAB Transparency and Consent Framework (TCF) signals. The Yandex Mobile Ads SDK reads the standard IAB consent signals so that vendor and purpose choices are not reduced to a single blanket setting.</p>
 <p>Where a privacy-options form is required, the app provides a Privacy Options control so you can review or change your choices. Your available choices depend on your location and applicable law. You can also reset or limit your advertising identifier through Android settings. Changing an advertising identifier does not necessarily stop all advertising or all data processing.</p>
 
 <h2>4. Browser version</h2>
