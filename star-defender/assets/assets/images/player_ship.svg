@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="160" viewBox="0 0 144 160"><defs><linearGradient id="h" x2="0" y2="1"><stop stop-color="#e6fdff"/><stop offset=".35" stop-color="#57dfff"/><stop offset="1" stop-color="#2475cf"/></linearGradient><linearGradient id="w" x2="1" y2="1"><stop stop-color="#8df8ff"/><stop offset="1" stop-color="#2360b6"/></linearGradient></defs><path d="M72 7 L91 65 135 118 105 127 72 109 39 127 9 118 53 65Z" fill="url(#w)" stroke="#d8fcff" stroke-width="5" stroke-linejoin="round"/><path d="M72 14 L85 83 72 107 59 83Z" fill="url(#h)" stroke="#fff" stroke-width="3"/><path d="M45 95 L29 130 51 119 64 108 M99 95 L115 130 93 119 80 108" fill="#ffb95e" stroke="#fff0c8" stroke-width="3"/><path d="M64 127 L72 154 80 127" fill="#ff6c91" stroke="#ffd4e0" stroke-width="3"/><circle cx="72" cy="74" r="7" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="176" viewBox="0 0 160 176">
+<defs>
+ <linearGradient id="hull" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4ffff"/><stop offset=".3" stop-color="#65eaff"/><stop offset=".7" stop-color="#2588d6"/><stop offset="1" stop-color="#12366f"/></linearGradient>
+ <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9affff"/><stop offset="1" stop-color="#1757a4"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".4" stop-color="#8cf7ff"/><stop offset="1" stop-color="#17619c"/></linearGradient>
+ <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8b0"/><stop offset=".4" stop-color="#ffb34e"/><stop offset="1" stop-color="#ff4e83" stop-opacity="0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M80 5 L98 55 151 112 139 143 101 128 80 111 59 128 21 143 9 112 62 55Z" fill="url(#wing)" stroke="#d9ffff" stroke-width="4" stroke-linejoin="round"/>
+<path d="M80 10 L99 76 90 130 80 146 70 130 61 76Z" fill="url(#hull)" stroke="#f2ffff" stroke-width="3"/>
+<path d="M80 25 L92 75 80 104 68 75Z" fill="url(#glass)" stroke="#fff" stroke-width="3"/>
+<path d="M78 34 L83 34 87 65 80 78 73 65Z" fill="#fff" opacity=".65"/>
+<path d="M25 113 L59 91 67 105 45 128Z M135 113 L101 91 93 105 115 128Z" fill="#174a86" stroke="#bafcff" stroke-width="2"/>
+<path d="M31 134 L25 171 48 146 61 129 M129 134 L135 171 112 146 99 129" fill="url(#flame)" filter="url(#glow)"/>
+<path d="M72 143 L80 174 88 143" fill="url(#flame)" filter="url(#glow)"/>
+<path d="M80 108 L80 137" stroke="#fff" stroke-width="3" opacity=".7"/>
+<circle cx="80" cy="83" r="4" fill="#fff"/>
+</svg>
